@@ -77,7 +77,7 @@ NetScope/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/NetScope.git
+git clone https://github.com/vxyz123/NetScope.git
 cd NetScope
 ```
 
@@ -174,14 +174,6 @@ authorization controls:
 NetScope is intended for **educational and authorized network monitoring only**.
 Do not use this tool on networks you do not own or have explicit permission to monitor.
 Unauthorized packet sniffing may be illegal in your jurisdiction.
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 ## Author
 
